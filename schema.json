@@ -1,0 +1,74 @@
+{
+ "columns": [
+  {
+   "name": "geonameid",
+   "type": "integer",
+   "description": "GeoNames identifier."
+  },
+  {
+   "name": "name",
+   "description": "Place name (UTF-8)."
+  },
+  {
+   "name": "ascii_name",
+   "description": "Plain ASCII name."
+  },
+  {
+   "name": "lat",
+   "type": "number",
+   "description": "Latitude, decimal degrees WGS84."
+  },
+  {
+   "name": "lon",
+   "type": "number",
+   "description": "Longitude, decimal degrees WGS84."
+  },
+  {
+   "name": "feature_code",
+   "description": "GeoNames feature code (PPL, PPLA...)."
+  },
+  {
+   "name": "country_code",
+   "description": "ISO 3166-1 alpha-2 country code."
+  },
+  {
+   "name": "country_name",
+   "description": "Country name."
+  },
+  {
+   "name": "admin1_code",
+   "description": "First-level admin division code."
+  },
+  {
+   "name": "admin1_name",
+   "description": "First-level admin division name, null if unknown."
+  },
+  {
+   "name": "admin2_code",
+   "description": "Second-level admin division code."
+  },
+  {
+   "name": "population",
+   "type": "integer",
+   "description": "Population, null if unknown."
+  },
+  {
+   "name": "elevation_m",
+   "type": "integer",
+   "description": "Elevation in metres, null if not given."
+  },
+  {
+   "name": "dem_m",
+   "type": "integer",
+   "description": "Digital elevation model value in metres."
+  },
+  {
+   "name": "timezone",
+   "description": "IANA timezone id."
+  },
+  {
+   "name": "modification_date",
+   "description": "Last modification date in GeoNames (YYYY-MM-DD)."
+  }
+ ]
+}

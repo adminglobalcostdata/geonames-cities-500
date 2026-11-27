@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "GeoNames Cities 500+: 236,971 places worldwide"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 236,971 cities and settlements (population above 500 or admin seats) from GeoNames: coordinates, country, admin region, population, elevation, timezone. Data from GeoNames (CC BY 4.0). Embedded data, no scraping, pay per record."
+url: "https://apify.com/phonic_lily/geonames-cities-500"
+repository-code: "https://github.com/adminglobalcostdata/geonames-cities-500"
+date-released: 2026-11-27
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - geonames
