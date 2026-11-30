@@ -80,7 +80,7 @@ Found an error or want a field added? Open an issue in this repository.
 
 ## More open data APIs
 
-Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples. Fields, extract and FAQ for this dataset: [adminglobalcostdata.github.io/datasets/geonames-cities-500.html](https://adminglobalcostdata.github.io/datasets/geonames-cities-500.html).
 
 Same theme:
 - [Natural Earth Populated Places: 7,342 cities worldwide](https://github.com/adminglobalcostdata/natural-earth-populated-places)
